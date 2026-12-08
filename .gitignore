@@ -1,0 +1,30 @@
+# Unreal Engine generated folders (rebuilt automatically)
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+Build/
+
+# Packaged builds
+Packaged/
+Packaged_*/
+Dist/
+
+# IDE / project files (regenerate with "Generate Visual Studio project files")
+.vs/
+.vscode/
+.idea/
+*.sln
+*.suo
+*.sdf
+*.opensdf
+*.VC.db
+*.VC.opendb
+*.code-workspace
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Unconfirmed-licence third-party content (suspected GTA V extracts). Kept out of the repository on purpose.
+Content/Cigar_room/
